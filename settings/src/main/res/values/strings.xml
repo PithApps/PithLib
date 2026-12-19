@@ -1,0 +1,37 @@
+<resources>
+	<string name="core_back">Back</string>
+	<string name="core_more">More options</string>
+	<string name="core_search_hint">Search settings</string>
+	<string name="core_no_results">No results</string>
+	<string name="core_menu_search">Search</string>
+	<string name="core_menu_export">Export settings</string>
+	<string name="core_menu_import">Import settings</string>
+	<string name="core_menu_share_theme">Share theme</string>
+	<string name="core_menu_paste_theme">Paste theme</string>
+	<string name="core_menu_help">Help</string>
+	<string name="core_menu_about">About</string>
+	<string name="core_import_title">Import settings</string>
+	<string name="core_import_message">Settings and files in the backup replace current ones. Anything not in the backup is kept.</string>
+	<string name="core_import_confirm">Import</string>
+	<string name="core_exported">Settings exported</string>
+	<string name="core_export_failed">Export failed</string>
+	<string name="core_imported">Settings imported</string>
+	<string name="core_import_failed">Import failed</string>
+	<string name="core_theme_invalid">Not a valid theme</string>
+	<string name="core_no_app">No app can handle this</string>
+	<string name="core_wiki">Open wiki</string>
+	<string name="core_source">Source code</string>
+	<string name="core_donate">Donate</string>
+	<string name="core_color_default">Theme default</string>
+	<string name="core_color_custom">Custom color</string>
+	<string name="core_color_invalid">Invalid color</string>
+	<string name="core_color_monet_title">Material You color</string>
+	<string name="core_color_monet_fmt">Material You: %1$s</string>
+	<string name="core_monet_primary">Primary</string>
+	<string name="core_monet_on_primary">On primary</string>
+	<string name="core_monet_secondary">Secondary</string>
+	<string name="core_monet_surface">Surface</string>
+	<string name="core_monet_background">Background</string>
+	<string name="core_monet_foreground">Foreground</string>
+	<string name="core_about_title">About %1$s</string>
+</resources>

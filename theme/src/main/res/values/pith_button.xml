@@ -1,0 +1,3 @@
+<resources>
+	<style name="PithButton" parent="@android:style/Widget.DeviceDefault.Button" />
+</resources>

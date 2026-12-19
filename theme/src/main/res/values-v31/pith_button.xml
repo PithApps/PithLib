@@ -1,0 +1,6 @@
+<resources>
+	<style name="PithButton" parent="@android:style/Widget.DeviceDefault.Button">
+		<item name="android:backgroundTint">@color/pith_button_bg</item>
+		<item name="android:textColor">@color/pith_button_text</item>
+	</style>
+</resources>

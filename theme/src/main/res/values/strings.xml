@@ -1,0 +1,7 @@
+<resources>
+	<string name="pith_no_app">No app available</string>
+	<string name="core_wiki">Open wiki</string>
+	<string name="core_source">Source code</string>
+	<string name="core_donate">Donate</string>
+	<string name="core_about_title">About %1$s</string>
+</resources>

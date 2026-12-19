@@ -1,0 +1,54 @@
+<resources>
+	<string name="app_name">PithApp</string>
+	<string name="hint_text">Try Settings → Appearance</string>
+	<string name="btn_settings">Settings</string>
+
+	<!-- Pages -->
+	<string name="n_root">Settings</string>
+	<string name="n_appearance">Appearance</string>
+	<string name="n_appearance_sum">Theme and colors</string>
+	<string name="n_behavior">Behavior</string>
+	<string name="n_behavior_sum">Text and hints on the main screen</string>
+	<string name="n_extras">Extras</string>
+	<string name="n_extras_sum">Launch counter and reset</string>
+
+	<!-- Appearance -->
+	<string name="s_theme">Theme</string>
+	<string name="theme_system">Follow system</string>
+	<string name="theme_light">Light</string>
+	<string name="theme_dark">Dark</string>
+	<string name="hdr_colors">Colors</string>
+	<string name="s_color_bg">Background</string>
+	<string name="s_color_bg2">Background 2</string>
+	<string name="s_color_fg">Foreground</string>
+	<string name="s_color_accent">Accent</string>
+	<string name="s_color_accent_fg">On accent</string>
+	<string name="hdr_theme_transfer">Import / Export theme</string>
+	<string name="s_share_theme">Share theme</string>
+	<string name="s_share_theme_sum">Send your current colors to another device or app</string>
+	<string name="s_paste_theme">Paste theme</string>
+	<string name="s_paste_theme_sum">Apply a theme copied to the clipboard</string>
+
+	<!-- Behavior -->
+	<string name="s_show_hint">Show hint</string>
+	<string name="s_show_hint_sum">A line of text under the greeting</string>
+	<string name="s_hint_dim">Dim the hint</string>
+	<string name="s_text_size">Text size</string>
+	<string name="s_text_size_sum">Moves the slider and the number field together</string>
+	<string name="s_greeting">Greeting</string>
+	<string name="g_hello">Hello</string>
+	<string name="g_hola">Hola</string>
+	<string name="g_pith">Pith</string>
+	<string name="toast_greeting_saved">Greeting saved</string>
+
+	<!-- Extras -->
+	<string name="hdr_data">Data</string>
+	<string name="s_launches">Launches</string>
+	<string name="s_reset">Reset colors</string>
+	<string name="s_reset_sum">Back to the default theme and colors</string>
+
+	<!-- Menu -->
+	<string name="help_message">This is a test app for PithLib. Change the colors in Appearance and go back to see them. Export and import settings from the ⋮ menu.</string>
+	<string name="about_message">Example app for PithLib.</string>
+	<string name="license_message">Copyright © 2026 Zariep\n\nThis program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, exclusively under version 3 of the License.</string>
+</resources>
